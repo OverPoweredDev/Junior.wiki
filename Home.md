@@ -9,7 +9,7 @@ Junior is an open-source Android app that helps you catalog the novel you're rea
 
 # Table of Contents
 
-- [Installation]()
+- [Installation](https://github.com/OverPoweredDev/Junior/wiki/Installation)
 - [Usage]()
 - [Development]()
     - [Navigation]()
