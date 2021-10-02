@@ -8,5 +8,4 @@ Contributions regarding the below are especially appreciated!
 * Adding features to the Application requested by users
 * Adding tests for the app
 
-The only thing I ask of you guys is to follow the directory structure as shown in this section.
 
