@@ -14,5 +14,5 @@ Junior is an open-source Android app that helps you catalog the novel you're rea
 - [Development](https://github.com/OverPoweredDev/Junior/wiki/Development)
     - [Navigation]()
     - [Getting Started]()
-    - [Contributing]()
+    - [Contributing](https://github.com/OverPoweredDev/Junior/wiki/Contributing)
 - [Other Stuff]()
